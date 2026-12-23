@@ -5,7 +5,10 @@
 // @description  超星学习通自动化学习辅助脚本：自适应视频策略与禁拖识别、独立暂停/中止、验证码暂停、章节待刷目录、视频弹题、跨页讨论、外链追踪与投票问卷处理、双模式 AI（纯文字/文字+图片）与 TTF/WOFF 16×16 字体解码，内置经典深色与可调透明度的 Gemini 主题。
 // @author       小梓啊
 // @license      MIT
-// @homepageURL  https://greasyfork.org/zh-CN/users/1674675-%E5%B0%8F%E6%A2%93%E5%95%8A
+// @homepageURL  https://github.com/Bzz233/cx-assistant
+// @supportURL   https://github.com/Bzz233/cx-assistant/issues
+// @updateURL    https://raw.githubusercontent.com/Bzz233/cx-assistant/main/cx-assistant.user.js
+// @downloadURL  https://raw.githubusercontent.com/Bzz233/cx-assistant/main/cx-assistant.user.js
 // @match        *://*.chaoxing.com/*
 // @match        *://*.edu.cn/*
 // @grant        GM_getValue
